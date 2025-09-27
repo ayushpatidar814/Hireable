@@ -35,7 +35,7 @@ const applyToJob = asyncHandler(async (req, res) => {
     const application = await Application.create({
         job: jobId,
         applicant: req.user.id,
-        resume: resume.secure_url.replace("/image/upload/", "/raw/upload/")
+        resume: resume.secure_url
     })
 
     return res
